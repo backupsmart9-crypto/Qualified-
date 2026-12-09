@@ -12,7 +12,7 @@ const products = [
     type: "Files & documents"
   },
   {
-    name: "Ruang Finansial",
+    name: "Financial Qualified",
     description: "Record income and expenses, and keep track of your daily finances.",
     href: "https://catatan-pengeluaran-xi.vercel.app",
     icon: Wallet,
