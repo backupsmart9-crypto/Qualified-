@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowUpRight, FileText, Wallet, Check, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowUpRight, FileText, Wallet, Languages, Check, Sparkles } from "lucide-react";
 import { notFound } from "next/navigation";
 
 const data = {
@@ -22,6 +22,16 @@ const data = {
     href: "https://catatan-pengeluaran-xi.vercel.app",
     icon: Wallet,
     color: "mint"
+  },
+  "english-qualified": {
+    name: "English Qualified",
+    category: "LANGUAGE LEARNING",
+    intro: "Make English part of your everyday routine.",
+    description: "A learning space for building English skills through lessons and consistent practice.",
+    features: ["Guided English learning", "Practice to build confidence", "A dedicated space for language study", "Learn at your own pace"],
+    href: "https://english-qualified.vercel.app",
+    icon: Languages,
+    color: "lavender"
   }
 };
 
