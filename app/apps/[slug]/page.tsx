@@ -19,7 +19,7 @@ const data = {
     intro: "A clearer view of your money.",
     description: "A personal finance workspace designed to help organize everyday income and expenses, review transactions, and understand your financial activity.",
     features: ["Income and expense tracking", "Transaction records", "Personal finance overview", "A simpler way to review money activity"],
-    href: null,
+    href: "https://catatan-pengeluaran-xi.vercel.app",
     icon: Wallet,
     color: "mint"
   }
