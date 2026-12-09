@@ -14,7 +14,7 @@ const data = {
     color: "lavender"
   },
   "ruang-finansial": {
-    name: "Ruang Finansial",
+    name: "Financial Qualified",
     category: "PERSONAL FINANCE",
     intro: "A clearer view of your money.",
     description: "A personal finance workspace designed to help organize everyday income and expenses, review transactions, and understand your financial activity.",
