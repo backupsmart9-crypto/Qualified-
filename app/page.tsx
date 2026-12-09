@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, ArrowRight, FileText, Wallet, Menu } from "lucide-react";
+import { ArrowUpRight, ArrowRight, FileText, Wallet, Menu, Languages } from "lucide-react";
 
 const products = [
   {
@@ -19,6 +19,15 @@ const products = [
     tone: "green",
     slug: "ruang-finansial",
     type: "Personal finance"
+  },
+  {
+    name: "English Qualified",
+    description: "Build your English skills through guided learning and regular practice.",
+    href: "https://english-qualified.vercel.app",
+    icon: Languages,
+    tone: "blue",
+    slug: "english-qualified",
+    type: "Language learning"
   }
 ];
 
@@ -42,14 +51,14 @@ export default function Home() {
         <div className="hero-art" aria-hidden="true">
           <div className="hero-art-card hero-art-blue"><FileText size={27}/><span>Documents</span></div>
           <div className="hero-art-card hero-art-green"><Wallet size={27}/><span>Finances</span></div>
-          <div className="hero-art-caption">TWO APPS. ONE PLACE.</div>
+          <div className="hero-art-caption">USEFUL APPS. ONE PLACE.</div>
         </div>
       </section>
 
       <section className="products section-wrap" id="products">
         <div className="section-heading">
           <div><p className="section-kicker">OUR APPS</p><h2>Choose what<br/>you need.</h2></div>
-          <p>Two practical apps, each made for a different part of your day.</p>
+          <p>Three practical apps for different everyday needs.</p>
         </div>
         <div className="product-grid">
           {products.map((product) => {
