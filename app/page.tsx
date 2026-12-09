@@ -35,7 +35,7 @@ export default function Home() {
         <Link href="/" className="brand"><span className="brand-mark">Q</span><span>qualified<span className="brand-dot">.</span></span></Link>
         <div className="nav-links"><a href="#products">Products</a><a href="#about">About</a></div>
         <a className="nav-cta" href="#products">Explore products <ArrowUpRight size={15}/></a>
-        <button className="mobile-menu" aria-label="Menu"><Menu size={21}/></button>
+        <a className="mobile-menu" aria-label="Explore products" href="#products"><Menu size={21}/></a>
       </nav>
 
       <section className="hero">
