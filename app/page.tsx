@@ -19,10 +19,10 @@ const products = [
     name: "Ruang Finansial",
     category: "PERSONAL FINANCE",
     description: "Bring more clarity to your everyday money. Track income, expenses, and your financial habits in one place.",
-    href: null,
+    href: "https://catatan-pengeluaran-xi.vercel.app",
     icon: Wallet,
     tone: "mint",
-    status: "App link to be connected",
+    status: "Available now",
     tags: ["Income & expenses", "Financial overview", "Transaction records"],
     slug: "ruang-finansial"
   }
