@@ -51,6 +51,7 @@ export default function Home() {
         <div className="hero-art" aria-hidden="true">
           <div className="hero-art-card hero-art-blue"><FileText size={27}/><span>Documents</span></div>
           <div className="hero-art-card hero-art-green"><Wallet size={27}/><span>Finances</span></div>
+          <div className="hero-art-card hero-art-gold"><Languages size={27}/><span>English</span></div>
           <div className="hero-art-caption">USEFUL APPS. ONE PLACE.</div>
         </div>
       </section>
