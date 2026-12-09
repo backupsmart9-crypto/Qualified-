@@ -36,6 +36,8 @@ a{color:inherit;text-decoration:none}
 .product-visual{height:175px;display:grid;place-items:center}
 .product-card.blue .product-visual{background:#A9D6F5}
 .product-card.green .product-visual{background:#eaf5ee}
+.product-card.gold .product-visual{background:#fff3df}
+.product-card.gold .product-icon{color:#aa8240;border-color:#f5e7c9}
 .product-icon{width:62px;height:62px;border-radius:15px;background:#fff;display:grid;place-items:center;color:#548fce;border:1px solid #e5eaf0}
 .green .product-icon{color:#58a982;border-color:#dceee3}
 .product-info{padding:23px 24px 20px}
