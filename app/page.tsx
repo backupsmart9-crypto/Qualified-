@@ -25,7 +25,7 @@ const products = [
     description: "Build your English skills through guided learning and regular practice.",
     href: "https://english-qualified.vercel.app",
     icon: Languages,
-    tone: "blue",
+    tone: "gold",
     slug: "english-qualified",
     type: "Language learning"
   }
